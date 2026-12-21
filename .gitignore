@@ -1,0 +1,13 @@
+# Build output
+build/
+build-*/
+.cache/
+compile_commands.json
+
+# Files experiments create at runtime
+*.txt
+*.log
+*.tmp
+
+# Keep CMake's own file
+!CMakeLists.txt
